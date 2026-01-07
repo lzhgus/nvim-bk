@@ -1,0 +1,25 @@
+# Neovim
+.netrwhist
+spell/
+plugin/
+swap/
+undo/
+session/
+shada/
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# LazyVim
+.tests
+.repro
+
+# Debug/test
+tt.*
+foo.*
+debug
+data
+doc/tags
