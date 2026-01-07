@@ -151,6 +151,11 @@ return {
     "nvim-cmp",
     dependencies = { "hrsh7th/cmp-emoji" },
     opts = function(_, opts)
+      -- Ensure formatting table exists (fixes tailwind extra error)
+      opts.formatting = opts.formatting or {}
+      opts.formatting.format = opts.formatting.format or function(_, item)
+        return item
+      end
       table.insert(opts.sources, { name = "emoji" })
     end,
   },
